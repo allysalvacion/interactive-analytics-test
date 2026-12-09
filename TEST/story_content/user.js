@@ -16,14 +16,22 @@ var slideHeight = player.slideHeight;
 var getKeyDown = player.getKeyDown;
 var keydown = player.keydown;
 var keyup = player.keyup;
-window.Script1 = function()
-{
-  console.log("escape_room_started");
-}
+  window.Script1 = function()
+  {
+    console.log("escape_room_started");
 
-window.Script2 = function()
-{
-  console.log("escape_room_completed");
-}
+    gtag('event', 'interactive_started', {
+      interactive_name: 'TEST'
+    });
+  }
+
+  window.Script2 = function()
+  {
+    console.log("escape_room_completed");
+
+    gtag('event', 'interactive_completed', {
+      interactive_name: 'TEST'
+    });
+  }
 
 };
